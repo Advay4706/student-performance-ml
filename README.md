@@ -81,7 +81,7 @@ Data Loading  ->  Preprocessing  ->  Feature Selection  ->  Model Training  ->  
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/YOUR_USERNAME/student-performance-ml.git
+git clone https://github.com/Advay4706/student-performance-ml.git
 cd student-performance-ml
 ```
 
@@ -111,4 +111,4 @@ Output will print in the terminal and `results.png` will be saved in the folder.
 ## Author
 
 **Advay**  
-Connect with me on [GitHub](https://github.com/YOUR_USERNAME)
+Connect with me on [GitHub](https://github.com/Advay4706)
